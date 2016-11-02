@@ -1,3 +1,15 @@
-Critique by: _replace with your name_
+Critique by: Michael Sheely
 
-_replace with critique_
+November 1, 2016
+
+I know you mentioned that one of the goals would be that the user can use the language to generate a list of `TODO`s.  However, when I think of existing software with a `TODO` list functionality, I often think of them including some manner by which one can "check off", or mark completed, the various different tasks.  I am curious if anything we talked in the class which introduced the "read-print-eval loop" could be interesting for this DSL to use, or if this would detract from the primary purpose of your language, allowing users to express their constraints in terms of subject material.
+
+I agree that it should be very useful to list things by subject.  I often find it to be the case that listing my homework and due dates is easier if I do it on a per-class basis, so I think that's a really great design decision!
+
+One interesting question (for me at least, perhaps you know the answer already) I have about the syntax is that of resolving dependencies.  I am curious if you are planning on using symbols at all to carry a meaning as complex as a dependency.  In particular, I could imagine in order to make the syntax seem intuitive, simply using an english word, say `requires` between a task and its dependencies.  On the other hand, this could be redundant, especially if the user is creating tasks which have a lot of dependencies. In this case, I might prefer a symbolic syntax like `<-` or even just a comma.  However, this runs the risk of having to interpret a symbol rather than read it and could make users who are not programmers less comfortable. On the other hand, it doesn't make any assumptions about the language of our users, meaning that providing internationalization could be as simple as providing Unicode support, which is not the case if we have an English keyword.
+
+Idea for a feature: If a user lists a task with a dependency that isn't a task, make it a task with no dependencies. (Possible issues with spelling mistakes by creating a difference between what the user thought the meaning of their code was and the actual semantics of their code.
+
+How will you tease out potential points of improvement from your user testing.  It might be easy to fall into the trap of just having people try out something you've made and asking "what do you think?"  This is better than nothing, but you might end up with unhelpful feedback because nothing about the language is obviously wrong, even if something could be better.  I'm still struggling with this as well, figuring out what to ask the users in order to best tease out potential points of further improvement, but this seems like a potential thing to think about soon.
+
+You mention Google Calendar as a product in a similar domain.  I am curious if you are planning on the output of your program to be aligned to a day or week slots, (i.e. gaps between tasks if there is nothing due in-between) or if they will be just a linear sequence of tasks due regardless of the time between their due dates.
