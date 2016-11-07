@@ -47,7 +47,7 @@ if they can figure it out without my help or if there's wording in either the
 manual or a different syntax that's more helpful.
 
 **What questions do you have for your critique partners? How can they best help
-you?**
+you?**  
 This is a very preliminary IR, supporting only the most basic functionality. 
 Along with commenting on if there's any way to better the IR already there, I
 would appreciate comments on what the next feature should be. I was thinking
