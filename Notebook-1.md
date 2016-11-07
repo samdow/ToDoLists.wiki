@@ -60,5 +60,5 @@ or is there a different feature that seems like it should be the first feature
 that I should add?
 
 **How much time did you spend on the project this week? If you're working in a
-team, how did you share the labor?**
+team, how did you share the labor?**  
 I spent 9 hours this week.
