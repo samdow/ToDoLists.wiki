@@ -21,15 +21,15 @@ two tasks.
 
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
-are you evaluating your design and implementation?**
+are you evaluating your design and implementation?**  
 In the last couple of days, I want to make a parser for the REPL loop and implement it.
 
 **What questions do you have for your critique partners? How can they best help
-you?**
+you?**  
 What are some commands you think would be helpful? I figure removing tasks from the to do
 list is important as well as moving things around, but are there other things that
 users might want to do?
 
 **How much time did you spend on the project this week? If you're working in a
-team, how did you share the labor?**
+team, how did you share the labor?**  
 This week, I spent 9 hours
